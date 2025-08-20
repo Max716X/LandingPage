@@ -1,0 +1,7 @@
+.header{
+  height: 20em;
+  background-image: url("assets/img/images.jpg");
+  background-size: cover;
+  background-position: center;
+  margin-bottom: 3em;
+}
